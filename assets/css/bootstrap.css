@@ -7880,7 +7880,11 @@ fieldset:disabled .btn {
 }
 
 .bg-abu {
-  background-color: #d9ead3;
+  background-color: #f4f6f9;
+}
+
+.bg-sidebar {
+  background-color: #1e293b;
 }
 
 .user-select-all {
