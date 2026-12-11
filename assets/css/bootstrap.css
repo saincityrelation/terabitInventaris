@@ -7855,6 +7855,34 @@ fieldset:disabled .btn {
   background-image: var(--bs-gradient) !important;
 }
 
+.bg-vanilla {
+  background-color: #e8d096;
+}
+
+.bg-green {
+  background-color: #6aa84f;
+}
+
+.bg-laut {
+  background-color: #6fa8dc;
+}
+
+.bg-memek {
+  background-color: #cc0000;
+}
+
+.bg-telek {
+  background-color: #ffd966;
+}
+
+.bg-janda {
+  background-color: #d5a6bd;
+}
+
+.bg-abu {
+  background-color: #d9ead3;
+}
+
 .user-select-all {
   -webkit-user-select: all !important;
   -moz-user-select: all !important;
