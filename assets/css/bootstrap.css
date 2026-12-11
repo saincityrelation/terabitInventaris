@@ -11251,12 +11251,59 @@ fieldset:disabled .btn {
   }
 }
 
-.text-stroke {
-  -webkit-text-stroke: 10px rgb(0, 0, 0); /* Ketebalan 1.5px dengan warna garis putih */
-  paint-order: stroke fill; /* Memastikan garis berada di luar huruf agar tulisan tidak mengecil */
+.w-20vw {
+  width: 20vw !important;
 }
 
-.container-keunggulan {
-  margin-top: 20px;
+.w-25vw {
+  width: 25vw !important;
 }
-/*# sourceMappingURL=bootstrap.css.map */
+
+.ml-20 {
+  margin-left: 20px !important;
+}
+
+.mr-20 {
+  margin-right: 20px !important;
+}
+
+.mt-20 {
+  margin-top: 20px !important;
+}
+
+.mb-20 {
+  margin-bottom: 20px !important;
+}
+
+.pl-20 {
+  padding-left: 20px !important;
+}
+
+.pr-20 {
+  padding-right: 20px !important;
+}
+
+.pt-20 {
+  padding-top: 20px !important;
+}
+
+.pb-20 {
+  padding-bottom: 20px !important;
+}
+
+.pt-10 {
+  padding-top: 10px !important;
+}
+
+.bg-nav {
+  background-color: #084298;
+}
+
+.mb-50 {
+  margin-bottom: 50px !important;
+}
+
+.items img {
+  max-width: 40px;
+  margin-right: 10px;
+}
